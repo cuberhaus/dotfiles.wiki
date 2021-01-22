@@ -174,6 +174,51 @@ cfdisk
 pacstrap /mnt base linux linux-firmware man-db man-pages texinfo vim sudo
 ```
 
+### GPG keys
+
+Install a [key](https://www.reddit.com/r/linuxquestions/comments/9fxddu/please_help_me_resolve_aur_signing_key_issue/)
+
+```bash
+gpg --keyserver hkp://pgp.mit.edu:80 --recv-keys CB9387521E1EE0127DA804843FDBB55084CC5D84
+```
+
+- hkp://pgp.mit.edu:80
+- hkps://pgp.mit.edu
+- hkps://keyserver.ubuntu.com
+- hkp://p80.pool.sks-keyservers.net:80
+
+### Jobs
+
+View all background jobs
+
+```bash
+jobs
+```
+
+Take a job from the background to the foreground
+
+> Takes job number 1 to the foreground
+
+```bash
+fg %1
+```
+
+Kill a specific job
+
+> Kills job number 2
+
+```bash
+kill %2
+```
+
+Pressing ‘CTRL+Z’ will suspend the current foreground job.
+
+Making a command execute in background when suspended
+
+```bash
+bg %1
+```
+
 [rclone_icon]: https://i.imgur.com/2S75O8C.png?1
 [ssh icon2]: https://i.imgur.com/RY2Xk5O.png?1
 [ssh icon]: https://i.imgur.com/Jtz8Dma.png?1
