@@ -1,1 +1,189 @@
-Arch
+## ![Arch icon][arch_icon] Arch
+
+### Pacman
+
+Print all environment variables:
+
+```bash
+env
+```
+
+Remove a package and its _dependancies_:
+
+```bash
+sudo pacman -Rs
+```
+
+Remove all **orphan** packages:
+
+```bash
+pacman -Rns $(pacman -Qtdq)
+```
+
+List all AUR packages:
+
+```bash
+pacman -Qm
+```
+
+List installed packages
+
+```bash
+pacman -Qqe > pkglist.txt
+```
+
+Remove cache:
+
+```bash
+yay -Sc
+```
+
+Identify which package owns a file
+
+```bash
+pacman -Qo /path/to/file
+```
+
+[Pacman failed to commit transaction:](https://forum.manjaro.org/t/update-or-package-installation-returns-failed-to-commit-transaction-conflicting-files-filename-exists-in-filesystem/3598)
+
+```bash
+sudo pacman -S $PACKAGE --overwrite '*'
+```
+
+### Usb
+
+Remove Usb safely:
+
+_Option 1_:
+
+```bash
+sync
+umount /dev/sdX
+```
+
+_Option 2_:
+
+```bash
+udisksctl unmount -b /dev/sdXY
+udisksctl power-off -b /dev/sdX
+```
+
+### Usage
+
+Print PATH:
+
+```bash
+path
+```
+
+Print environment variables:
+
+```bash
+printenv
+```
+
+Print out installed packages by [Homebrew][brew page]:
+
+```bash
+brew leaves
+```
+
+Find out class of an app:
+
+```bash
+xprop
+```
+
+View resources usage:
+
+```bash
+htop
+```
+
+View disk usage:
+
+```bash
+ncdu
+```
+
+Show all attached devices:
+
+```bash
+lsblk
+```
+
+To copy files from one place to another place:
+
+```bash
+dd
+```
+
+Show swap memory:
+
+```bash
+swapon --show
+```
+
+Gives information about a disk:
+
+```bash
+fdisk -l /dev/sdx
+```
+
+List blocks with label and [UUID](https://wiki.archlinux.org/index.php/Persistent_block_device_naming)
+
+```bash
+lsblk -f
+```
+
+List currently running services:
+
+```bash
+systemctl --type=service
+```
+
+Show systemd Journal:
+
+```bash
+journalctl
+```
+
+Change user owner of a file:
+
+```bash
+chown $user $file
+```
+
+Change group of a file:
+
+```bash
+chgrp $group $file
+```
+
+### Disk Partition
+
+Use cfdisk instead of fdisk
+
+```bash
+cfdisk
+```
+
+### Pacstrap
+
+```bash
+pacstrap /mnt base linux linux-firmware man-db man-pages texinfo vim sudo
+```
+
+[rclone_icon]: https://i.imgur.com/2S75O8C.png?1
+[ssh icon2]: https://i.imgur.com/RY2Xk5O.png?1
+[ssh icon]: https://i.imgur.com/Jtz8Dma.png?1
+[gnu icon]: https://i.imgur.com/dc4F2u2.png?1
+[windows 10 icon]: https://i.imgur.com/b3co2Zl.png
+[ova]: https://wikis.utexas.edu/display/MSBTech/Installing+OVA+files+using+VirtualBox#:~:text=An%20OVA%20file%20is%20an,have%20installed%20on%20your%20computer.
+[brew page]: https://brew.sh/
+[manjaro_icon]: https://i.imgur.com/rfuvfYo.png
+[arch_icon]: https://upload.wikimedia.org/wikipedia/commons/a/a5/Archlinux-icon-crystal-64.svg
+[ubuntu_icon]: https://i.imgur.com/EX9n2Ib.png?1
+[macos_icon]: https://i.imgur.com/olG7ewE.png?1
+[gentoo_icon]: https://i.imgur.com/cKReKS2.png
+[only commit]: https://stackoverflow.com/questions/9683279/make-the-current-commit-the-only-initial-commit-in-a-git-repository
