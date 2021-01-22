@@ -8,14 +8,6 @@ Fix brew
 brew doctor
 ```
 
-# ![Ubuntu][ubuntu_icon] Ubuntu
-
-Print out manually installed packages
-
-```bash
-comm -23 <(apt-mark showmanual | sort -u) <(gzip -dc /var/log/installer/initial-status.gz | sed -n 's/^Package: //p' | sort -u)
-```
-
 [rclone_icon]: https://i.imgur.com/2S75O8C.png?1
 [ssh icon2]: https://i.imgur.com/RY2Xk5O.png?1
 [ssh icon]: https://i.imgur.com/Jtz8Dma.png?1
