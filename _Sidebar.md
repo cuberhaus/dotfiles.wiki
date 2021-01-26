@@ -1,1 +1,1 @@
-# Arch
+Here you'll find all things i've learnt from linux thus far, enjoy!
