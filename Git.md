@@ -1,11 +1,5 @@
 ## ![Imgur](https://i.imgur.com/nnJ6y17.png) Git
 
-Install this repo:
-
-```bash
-git clone --recurse-submodules https://github.com/cuberhaus/dotfiles ~/dotfiles/dotfiles
-```
-
 Add new submodule
 
 ```bash
@@ -24,7 +18,7 @@ Update all submodules:
 git submodule update --recursive --remote
 ```
 
-Clone newly added submodules  
+Clone newly added submodules
 _See:_ [1](https://stackoverflow.com/questions/1030169/easy-way-to-pull-latest-of-all-git-submodules) and [2](https://stackoverflow.com/questions/38208748/how-do-i-clone-a-local-repo-with-submodules)
 
 ```bash
