@@ -69,7 +69,10 @@ udisksctl power-off -b /dev/sdX
 ```
 
 ### Usage
-
+See [Default gateway](https://en.wikipedia.org/wiki/Default_gateway)
+```
+route
+```
 Print PATH:
 
 ```bash
