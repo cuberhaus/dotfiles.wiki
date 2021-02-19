@@ -1,32 +1,6 @@
 ## ![Arch icon][arch_icon] Arch
 
 ### Pacman
-View file:
-```
-vim /etc/X11/xorg.conf.d/00-keyboard.conf
-```
-
-https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Frequently_used_XKB_options
-See mappings:
-```bash
-setxkbmap -print -verbose 10
-```
-
-https://man.archlinux.org/man/xkeyboard-config.7
-https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Using_localectl
-Swap caps spanish keyboard:
-```bash
-localectl --no-convert set-x11-keymap es pc104 cat caps:swapescape
-localectl --no-convert set-x11-keymap es pc105 "" caps:swapescape
-```
-
-https://wiki.archlinux.org/index.php/Linux_console/Keyboard_configuration
-https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration
-USE ONLY WITH US KEYBOARD  
-altgr to type á
-```
-setxkbmap -rules evdev -model evdev -layout us -variant altgr-intl
-```
 
 Print all environment variables:
 
