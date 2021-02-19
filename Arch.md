@@ -17,6 +17,7 @@ https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Using_localectl
 Swap caps spanish keyboard:
 ```bash
 localectl --no-convert set-x11-keymap es pc104 cat caps:swapescape
+localectl --no-convert set-x11-keymap es pc105 "" caps:swapescape
 ```
 
 https://wiki.archlinux.org/index.php/Linux_console/Keyboard_configuration
