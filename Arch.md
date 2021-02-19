@@ -16,7 +16,7 @@ https://man.archlinux.org/man/xkeyboard-config.7
 https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Using_localectl
 Swap caps:
 ```bash
-localectl set-x11-keymap es caps:swapescape
+localectl --no-convert set-x11-keymap es pc104 cat caps:swapescape
 ```
 
 Print all environment variables:
