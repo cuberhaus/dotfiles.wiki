@@ -14,9 +14,17 @@ setxkbmap -print -verbose 10
 
 https://man.archlinux.org/man/xkeyboard-config.7
 https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Using_localectl
-Swap caps:
+Swap caps spanish keyboard:
 ```bash
 localectl --no-convert set-x11-keymap es pc104 cat caps:swapescape
+```
+
+https://wiki.archlinux.org/index.php/Linux_console/Keyboard_configuration
+https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration
+USE ONLY WITH US KEYBOARD  
+altgr to type á
+```
+setxkbmap -rules evdev -model evdev -layout us -variant altgr-intl
 ```
 
 Print all environment variables:
