@@ -1,6 +1,23 @@
 ## ![Arch icon][arch_icon] Arch
 
 ### Pacman
+View file:
+```
+vim /etc/X11/xorg.conf.d/00-keyboard.conf
+```
+
+https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Frequently_used_XKB_options
+See mappings:
+```bash
+setxkbmap -print -verbose 10
+```
+
+https://man.archlinux.org/man/xkeyboard-config.7
+https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Using_localectl
+Swap caps:
+```bash
+localectl set-x11-keymap es caps:swapescape
+```
 
 Print all environment variables:
 
