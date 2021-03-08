@@ -6,7 +6,7 @@ To sync a remote to a local folder
 > REMOTENAME: drive:
 
 ```bash
-rclone -P sync SOURCEDIRECTORY drive:DIRECTORYBEINGCOPIEDTO
+rclone -P sync .thunderbird drive:Thunderbird
 ```
 
 To sync a folder to a remote
@@ -14,7 +14,7 @@ To sync a folder to a remote
 > folder = remote
 
 ```bash
-rclone -P sync drive:SOURCEDIRECTORY DIRECTORYBEINGCOPIEDTO 
+rclone -P sync drive:Thunderbird .thunderbird
 ```
 
 Configure rclone:
