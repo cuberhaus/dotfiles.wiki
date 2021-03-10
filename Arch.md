@@ -57,7 +57,9 @@ setxkbmap -rules evdev -model evdev -layout us -variant altgr-intl
 
 ### Bluetooth
 To use microphone on bluetooth headset swap from A2DP profile in bluetooth manager or pavucontrol to HSP/HFP
-
+https://wiki.archlinux.org/index.php/Bluetooth_headset
+https://bbs.archlinux.org/viewtopic.php?id=116895
+https://www.philips.co.in/c-f/XC000008687/what-is-a-bluetooth-profile-hsp,-hsp,-a2dp,-avrcp
 ### Pacman
 
 Print all environment variables:
