@@ -1,1 +1,7 @@
 # Libre Office
+
+## Return to last edit position when opening files (You want this!)
+Tools->Options->User Data ->First/last name/initials
+or
+alt+f12->User Data ->First/last name/initials
+> Allows libre office to know which user is opening a file so it can save some cache information
