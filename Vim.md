@@ -9,9 +9,9 @@ vim --clean
 :messages
 ```
 ## Comment line
-gc - toggles line comment. For example gcc to toggle line comment for current line and gc2j to toggle line comments for the current line and the next two lines.
+**gc** - toggles line comment. For example gcc to toggle line comment for current line and gc2j to toggle line comments for the current line and the next two lines.
 - VS CODE
-gC - toggles block comment. For example gCi) to comment out everything within parentheses.
+**gC** - toggles block comment. For example gCi) to comment out everything within parentheses.
 ## Change/Delete/Add surrounding like " " ' ' ( ) [ ] etc
 | Surround Command	Description| |
 |--|--|
@@ -24,11 +24,11 @@ Open { or [ to add spaces in between and closing ] }  for no spaces: cs]{
 { Hello } world!
 ## Jump around
 
-Press Ctrl-O to jump back to the previous (older) location.
-Press Ctrl-I (same as Tab) to jump forward to the next (newer) location.
+Press **Ctrl-O** to jump back to the previous (older) location.
+Press **Ctrl-I** (same as Tab) to jump forward to the next (newer) location.
 
-Jump to category under the cursor<C-]>
-Jump back <C-T>
+Jump to category under the cursor **<C-]>**
+Jump back **<C-T>**
 
 Press Enter to jump to the subject (topic) under the cursor.
 Press Backspace to return from the last jump.
