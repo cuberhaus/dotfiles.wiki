@@ -283,6 +283,12 @@ Making a command execute in background when suspended
 ```bash
 bg %1
 ```
+### Bash
+brace expansion:
+```
+mkdir Teoria\ {1..4}
+```
+Result: creates folders named Teoria 1, Teoria 2, Teoria 3, Teoria 4
 
 [rclone_icon]: https://i.imgur.com/2S75O8C.png?1
 [ssh icon2]: https://i.imgur.com/RY2Xk5O.png?1
