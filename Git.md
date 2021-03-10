@@ -1,5 +1,10 @@
 ## ![Imgur](https://i.imgur.com/nnJ6y17.png) Git
 
+Go back to a previous commit and uncommit it, keeping any changes done until that commit:
+```
+git reset --soft HEAD^
+```
+
 Add new submodule
 
 ```bash
