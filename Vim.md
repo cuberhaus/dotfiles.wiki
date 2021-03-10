@@ -44,6 +44,7 @@ Press **Backspace** to return from the last jump.
 map <buffer> <CR> <C-]>
 map <buffer> <BS> <C-T>
 ```
+
 ## Re-select last visual select
 ```
 gv
