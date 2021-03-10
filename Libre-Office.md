@@ -5,3 +5,7 @@ Tools->Options->User Data ->First/last name/initials
 or  
 alt+f12->User Data ->First/last name/initials  
 > Allows libre office to know which user is opening a file so it can save some cache information
+
+## Plugins
+Plugins folder is located under /.local/LibreOfficePluggins  
+Install plugins by right clicking .oxt files
