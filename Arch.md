@@ -34,22 +34,19 @@ View file:
 vim /etc/X11/xorg.conf.d/00-keyboard.conf
 ```
 
-https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Frequently_used_XKB_options
-See mappings:
+See mappings for [xkb](https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Frequently_used_XKB_options):
 ```bash
 setxkbmap -print -verbose 10
 ```
 
-https://man.archlinux.org/man/xkeyboard-config.7
-https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Using_localectl
-Swap caps spanish keyboard:
+Swap caps [spanish keyboard](https://man.archlinux.org/man/xkeyboard-config.7) with [localectl](https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration#Using_localectl):
 ```bash
 localectl --no-convert set-x11-keymap es pc104 cat caps:swapescape
 localectl --no-convert set-x11-keymap es pc105 "" caps:swapescape
 ```
 
-https://wiki.archlinux.org/index.php/Linux_console/Keyboard_configuration
-https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration
+With [linux systemd options](https://wiki.archlinux.org/index.php/Linux_console/Keyboard_configuration) (xbd) or [xorg](https://wiki.archlinux.org/index.php/Xorg/Keyboard_configuration) (xkb)
+
 USE ONLY WITH US KEYBOARD  
 altgr to type á
 ```
