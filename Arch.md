@@ -55,6 +55,9 @@ setxkbmap -rules evdev -model evdev -layout us -variant altgr-intl
 
 ## Usage
 
+### Bluetooth
+To use microphone on bluetooth headset swap from A2DP profile in bluetooth manager or pavucontrol to HSP/HFP
+
 ### Pacman
 
 Print all environment variables:
@@ -104,6 +107,8 @@ pacman -Qo /path/to/file
 ```bash
 sudo pacman -S $PACKAGE --overwrite '*'
 ```
+#### Flags
+- [--needed](https://superuser.com/questions/568967/prevent-pacman-from-reinstalling-packages-that-were-already-installed): prevent pacman from reinstalling packages that were already installed
 
 ### Usb
 
