@@ -1,5 +1,15 @@
 ## ![Imgur](https://i.imgur.com/nnJ6y17.png) Git
 
+[Go](https://git-scm.com/docs/git-checkout) back 'x' revisions back on a file:
+```
+git checkout HEAD~x Makefile
+```
+
+Go back 'x' revisions back:
+```
+git checkout HEAD~x
+```
+
 Go back to a previous commit and uncommit it, keeping any changes done until that commit:
 ```
 git reset --soft HEAD^
