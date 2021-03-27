@@ -1,12 +1,20 @@
-## ![Mac][macos_icon] MacOS
+# ![Mac][macos_icon] MacOS
 
-### Brew
+## Brew
 
 Fix brew
 
 ```bash
 brew doctor
 ```
+
+## ctrl + space not working? 
+[Disable change language shortcut](https://forum.sublimetext.com/t/os-x-control-space-not-working/2145/3)
+
+## Get italics in terminal:
+tic xterm-256color-italic.terminfo
+
+https://alexpearce.me/2014/05/italics-in-iterm2-vim-tmux/
 
 [rclone_icon]: https://i.imgur.com/2S75O8C.png?1
 [ssh icon2]: https://i.imgur.com/RY2Xk5O.png?1
