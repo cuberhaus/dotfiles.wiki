@@ -131,6 +131,16 @@ udisksctl power-off -b /dev/sdX
 ```
 
 ### Usefull commands
+See who is connected to your computer:
+
+> ":0" if its yourself and different ip if its an outsider
+```
+who
+```
+Check who is connected to the same router
+```
+arp
+```
 See [Default gateway](https://en.wikipedia.org/wiki/Default_gateway)
 ```
 route
