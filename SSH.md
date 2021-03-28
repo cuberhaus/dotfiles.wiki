@@ -1,5 +1,11 @@
 ## ![SSH icon2][ssh icon2] SSH
 
+Connect to a computer using ssh:
+> Use arp -a to look for possible pc's to connect to
+```
+ssh user@ip_or_alias
+```
+
 Create the [key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
 
 ```bash
