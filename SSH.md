@@ -1,7 +1,8 @@
 ## ![SSH icon2][ssh icon2] SSH
 
 Connect to a computer using ssh:
-> Use arp -a to look for possible pc's to connect to
+> systemctl start/enable sshd "ssh daemon"
+> Use arp -a to look for possible pc's to connect to.  
 ```
 ssh user@ip_or_alias
 ```
