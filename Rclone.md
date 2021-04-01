@@ -7,6 +7,7 @@ To sync a remote to a local folder
 
 ```bash
 rclone -P sync .thunderbird drive:Thunderbird
+rclone -P sync .Calibre\ Library drive:Calibre/Calibre\ Library
 ```
 
 To sync a folder to a remote
