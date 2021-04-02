@@ -1,6 +1,6 @@
 ## ![Rclone_icon][rclone_icon] Rclone
 
-To sync a remote to a local folder
+Make remote an exact copy of the local folder
 
 > remote = folder  
 > REMOTENAME: drive:
@@ -10,7 +10,7 @@ rclone -P sync ~/thunderbird drive:Thunderbird
 rclone -P sync ~/Calibre\ Library drive:Calibre/Calibre\ Library
 ```
 
-To sync a folder to a remote
+Make local folder an exact copy of the remote
 
 > folder = remote
 
