@@ -1,6 +1,8 @@
 ## ![Rclone_icon][rclone_icon] Rclone
 
 Make remote an exact copy of the local folder
+> If you were to use copy (instead of sync, it wouldn't delete extra files on the remote that are no longer needed, what we want
+> in this case is for the destination to be an exact copy.
 
 > remote = folder  
 > REMOTENAME: drive:
