@@ -12,6 +12,27 @@ usermod -a -G input pol
 ```
 - Activate [REISUB](https://forum.manjaro.org/t/howto-reboot-turn-off-your-frozen-computer-reisub-reisuo/3855) for safe reboots if computer freezes.
 
+#### Bluetooth
+https://wiki.archlinux.org/index.php/Bluetooth#Auto_power-on_after_boot
+- Auto power-on after boot
+    ```
+    /etc/bluetooth/main.conf
+
+    [Policy]
+    AutoEnable=true
+    ```
+https://wiki.archlinux.org/index.php/Bluetooth_headset#Setting_up_auto_connection
+- Setting up auto connection
+    ```
+    /etc/pulse/default.pa
+
+    ### Automatically switch to newly-connected devices
+    load-module module-switch-on-connect
+    ```
+Make sure that your bluetooth audio device is trusted, otherwise repeated pairing will fail.
+
+By default, your Bluetooth adapter will not power on after boot.
+
 ### Video Card
 Configure nvidia nvidia-xconfig.
 
