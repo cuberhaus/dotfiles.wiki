@@ -3,7 +3,8 @@
 ## Arch Install
 
 ### To do:
-- Video makes backlight work and wheel gives you sudo privileges.
+- Give your user privileges
+> Video makes backlight work and wheel gives you sudo privileges.
 
 ```bash
 usermod -a -G video pol
@@ -11,6 +12,16 @@ usermod -a -G wheel pol
 usermod -a -G input pol
 ```
 - Activate [REISUB](https://forum.manjaro.org/t/howto-reboot-turn-off-your-frozen-computer-reisub-reisuo/3855) for safe reboots if computer freezes.
+
+#### Rclone
+Configure rclone with
+```
+rclone config
+```
+Then clone from drive:
+```
+rclonepull
+```
 
 #### Bluetooth
 https://wiki.archlinux.org/index.php/Bluetooth#Auto_power-on_after_boot
