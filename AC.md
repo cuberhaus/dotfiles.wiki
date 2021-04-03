@@ -63,3 +63,7 @@ Para activar las optimizaciones en el compilador añadimos -O0 -O1 -O2 -O3
     valgrind --tool=lackey ./miejecutable
     ```
 
+Convert machine code (in binary) to assembly
+```
+objdump -d objecte.o
+```
