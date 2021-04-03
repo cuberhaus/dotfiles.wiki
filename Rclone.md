@@ -17,7 +17,7 @@ Make local folder an exact copy of the remote
 > folder = remote
 
 ```bash
-rclone -P sync drive:Thunderbird .thunderbird
+rclone -P sync drive:Thunderbird ~/thunderbird
 rclone -P sync drive:Calibre/Calibre\ Library ~/Calibre\ Library
 ```
 
