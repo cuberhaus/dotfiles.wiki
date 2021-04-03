@@ -1,4 +1,5 @@
-# ![Imgur](https://imgur.com/YhHrNfG) Vim
+# ![Imgur](https://i.imgur.com/YhHrNfG.png?1) Text editor 
+> A.k.a. The best Editor
 
 ## Clean Launch
 ```
