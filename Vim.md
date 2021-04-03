@@ -1,4 +1,4 @@
-# Vim
+# ![Imgur](https://imgur.com/YhHrNfG) Vim
 
 ## Clean Launch
 ```
