@@ -86,8 +86,13 @@ setxkbmap -rules evdev -model evdev -layout us -variant altgr-intl
 ```
 ## Application shortcut location
 /usr/share/applications
-/home/$USER/.local/share/applications
 
+/home/$USER/.local/share/applications
+### Discord fix long calls
+Modify .desktop discord file:
+```
+Exec=/usr/bin/discord --no-sandbox
+```
 ## Usage
 
 ### Bluetooth
