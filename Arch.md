@@ -24,25 +24,26 @@ rclonepull
 ```
 
 #### Bluetooth
-https://wiki.archlinux.org/index.php/Bluetooth#Auto_power-on_after_boot
-- Auto power-on after boot
+
+- [Auto power-on](https://wiki.archlinux.org/index.php/Bluetooth#Auto_power-on_after_boot) after boot
     ```
     /etc/bluetooth/main.conf
 
     [Policy]
     AutoEnable=true
     ```
-https://wiki.archlinux.org/index.php/Bluetooth_headset#Setting_up_auto_connection
-- Setting up auto connection
+
+By default, your Bluetooth adapter will not power on after boot.
+- [Setting up auto connection](https://wiki.archlinux.org/index.php/Bluetooth_headset#Setting_up_auto_connection)
     ```
     /etc/pulse/default.pa
 
     ### Automatically switch to newly-connected devices
     load-module module-switch-on-connect
     ```
-Make sure that your bluetooth audio device is trusted, otherwise repeated pairing will fail.
 
-By default, your Bluetooth adapter will not power on after boot.
+##### Trust
+Make sure that your bluetooth audio device is trusted, otherwise repeated pairing will fail.
 
 ### Video Card
 Configure nvidia nvidia-xconfig.
@@ -84,15 +85,18 @@ altgr to type á
 ```
 setxkbmap -rules evdev -model evdev -layout us -variant altgr-intl
 ```
-## Application shortcut location
-/usr/share/applications
-
-/home/$USER/.local/share/applications
 ### Discord fix long calls
 Modify .desktop discord file:
 ```
 Exec=/usr/bin/discord --no-sandbox
 ```
+
+## Application shortcut location
+https://wiki.archlinux.org/index.php/Desktop_entries
+
+/usr/share/applications
+
+/home/$USER/.local/share/applications
 ## Usage
 
 ### Bluetooth
