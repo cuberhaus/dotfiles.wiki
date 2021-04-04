@@ -6,6 +6,9 @@ f5fpc -s -x -t https://upclink.upc.edu
 f5fpc --stop
 ```
 
+## How to format USB
+Format as [exFAT](https://www.howtogeek.com/73178/what-file-system-should-i-use-for-my-usb-drive/#:~:text=File%20systems%20are%20the%20sort,run%20into%20others%20on%20occasion.) for most compatibility with every OS and over 4GB files compatible.
+
 ## Application shortcut location
 https://wiki.archlinux.org/index.php/Desktop_entries
 
@@ -90,6 +93,13 @@ udisksctl power-off -b /dev/sdX
 ```
 
 ### Usefull commands
+
+Show where a executable is at:
+```
+which firefox
+whereis firefox
+```
+
 See who is connected to your computer:
 
 > ":0" if its yourself and different ip if its an outsider

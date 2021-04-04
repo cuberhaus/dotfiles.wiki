@@ -51,9 +51,6 @@ Configure nvidia nvidia-xconfig.
 ## LightDM permissions "Wallpaper error"
 Wallpaper error when background is set in desktop, it will also be used by LightDM unless the picture isn't coming from /usr/share/backgrounds.
 
-## How to format USB
-Format as [exFAT](https://www.howtogeek.com/73178/what-file-system-should-i-use-for-my-usb-drive/#:~:text=File%20systems%20are%20the%20sort,run%20into%20others%20on%20occasion.) for most compatibility with every OS and over 4GB files compatible.
-
 ## Swap escape and caps
 
 View file:
@@ -81,4 +78,7 @@ Modify .desktop discord file:
 ```
 Exec=/usr/bin/discord --no-sandbox
 ```
+[Why?](https://www.reddit.com/r/archlinux/comments/kcbjcu/discord_becomes_laggy_during_long_voice_calls/)
 
+## Pulseaudio
+[Troubleshoot PulseAudio](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting)
