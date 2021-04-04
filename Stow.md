@@ -32,7 +32,7 @@ Steps:
 cd ~
 mkdir dotfiles
 cd dotfiles
-git clone https://github.com/Pol-Gil/ArchDotfiles
+git clone https://github.com/cuberhaus/dotfiles
 stow -nvt ~ dotfiles/
 ```
 
