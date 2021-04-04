@@ -1,7 +1,6 @@
 # Arch Install
 
-## To do:
-### Give your user privileges
+## Give your user privileges
 > Video makes backlight work and wheel gives you sudo privileges.
 
 ```bash
@@ -9,10 +8,10 @@ usermod -a -G video pol
 usermod -a -G wheel pol
 usermod -a -G input pol
 ```
-### Reisub
+## Reisub
 Activate [REISUB](https://forum.manjaro.org/t/howto-reboot-turn-off-your-frozen-computer-reisub-reisuo/3855) for safe reboots if computer freezes.
 
-### Rclone setup
+## Rclone setup
 > Used to download Calibre Library and .thunderbird
 
 - Configure rclone with:
@@ -24,7 +23,7 @@ rclone config
 rclonepull
 ```
 
-### Bluetooth
+## Bluetooth
 
 - [Auto power-on](https://wiki.archlinux.org/index.php/Bluetooth#Auto_power-on_after_boot) after boot
     ```
@@ -43,7 +42,7 @@ By default, your Bluetooth adapter will not power on after boot.
     load-module module-switch-on-connect
     ```
 
-#### Trust
+### Trust
 Make sure that your bluetooth audio device is trusted, otherwise repeated pairing will fail.
 
 ## Video Card
