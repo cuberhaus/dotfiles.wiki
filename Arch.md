@@ -269,6 +269,19 @@ mkdir Teoria\ {1..4}
 ```
 Result: creates folders named Teoria 1, Teoria 2, Teoria 3, Teoria 4
 
+### Wayland with LightDM
+Steps:
+https://www.reddit.com/r/antergos/comments/9h7grw/how_to_wayland_with_lightdm/ 
+1. Verify that you have a Gnome session in /usr/share/wayland-sessions.
+
+2. Using root privilege open a text editor of your preference and edit the /etc/lightdm/lightdm.conf file and uncomment the following line: sessions-directory=/usr/share/lightdm/sessions:/usr/share/xsessions:/usr/share/wayland-sessions
+
+3. Using root privilege (su or sudo) go to /usr/share/xsessions and move (mv) the gnome.desktop file to gnome.desktop.bak or whatever extension you want at the end of that file name: i.e $ sudo mv gnome.desktop gnome.desktop.bak
+
+4. DO NOT change the name of the other session called gnome-xorg.desktop. Be sure that you are renaming that file under /usr/share/wayland-sessions.
+
+5. Now reboot the machine and select the appropriate sessions in the lightdm sessions list. There are no more duplicated Gnome names, but one called Gnome and other for xorg called Gnome-xorg. Try the Gnome one and check in gnome-terminal if the Wayland protocol is being used: echo $XDG_SESSION_TYPE The response of that command should be wayland.
+
 [rclone_icon]: https://i.imgur.com/2S75O8C.png?1
 [ssh icon2]: https://i.imgur.com/RY2Xk5O.png?1
 [ssh icon]: https://i.imgur.com/Jtz8Dma.png?1
