@@ -1,5 +1,14 @@
 # ![Arch icon][arch_icon] Arch
 
+## Whatsapp-nativefier fix
+Pressing ctrl+shift+i (on Linux) and the Devtools window will open. Then click on Application -> Service Workers And check the option Bypass for network.
+
+Now press ctrl+r to reload. And ctrl+shift+i to close the Devtools.
+
+Whenever you open your whatsapp the problem will occur, but since the Bypass for network option has already been enabled, you only need to press ctrl+shift+i (open devtools), ctrl+r (reload), ctrl+shift+i (close devtools)
+
+
+
 ## Connect to upclink VPN
 ```bash
 f5fpc -s -x -t https://upclink.upc.edu
