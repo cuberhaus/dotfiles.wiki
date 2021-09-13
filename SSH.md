@@ -30,13 +30,13 @@ git remote -v
 Change from Https to SSH
 
 ```bash
-git remote set-url origin git@github.com:cuberhaus/fib.git
+git remote set-url origin git@github.com:cuberhaus/dotfiles.git
 ```
 
 Change from SSH to Https
 
 ```bash
-git remote set-url origin https://github.com/cuberhaus/fib.git
+git remote set-url origin https://github.com/cuberhaus/dotfiles.git
 ```
 
 [rclone_icon]: https://i.imgur.com/2S75O8C.png?1
