@@ -22,7 +22,8 @@ rclone -P sync drive:Calibre/Calibre\ Library ~/Calibre\ Library
 ```
 On Windows:
 ```
-rclone sync drive:Calibre/Calibre` Library ~/Calibre` Library -P --create-empty-src-dirs
+cd $HOME
+rclone sync drive:Calibre/Calibre` Library Calibre` Library -P --create-empty-src-dirs
 ```
 
 Configure rclone:
