@@ -20,6 +20,10 @@ Make local folder an exact copy of the remote
 rclone -P sync drive:Thunderbird ~/.thunderbird
 rclone -P sync drive:Calibre/Calibre\ Library ~/Calibre\ Library
 ```
+On Windows:
+```
+rclone sync drive:Calibre/Calibre` Library ~/Calibre` Library -P --create-empty-src-dirs
+```
 
 Configure rclone:
 
