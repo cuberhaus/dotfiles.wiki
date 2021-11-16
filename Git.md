@@ -72,6 +72,8 @@ git branch -m master  # Rename the current branch to master
 git push -f origin master  # Force push master branch to github
 git reflog expire --all --expire=now  # remove hidden refs
 git gc --aggressive --prune=all     # remove the old files
+git commit -m "First commit"
+git push -f origin master
 
 ```
 
