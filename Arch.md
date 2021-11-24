@@ -14,6 +14,19 @@ Whenever you open your whatsapp the problem will occur, but since the Bypass for
 f5fpc -s -x -t https://upclink.upc.edu
 f5fpc --stop
 ```
+## Java JDK Configuration
+
+
+```
+archlinux-java <COMMAND>
+
+COMMAND:
+	status		List installed Java environments and enabled one
+	get		Return the short name of the Java environment set as default
+	set <JAVA_ENV>	Force <JAVA_ENV> as default
+	unset		Unset current default Java environment
+	fix		Fix an invalid/broken default Java environment configuration
+```
 
 ## How to format USB
 Format as [exFAT](https://www.howtogeek.com/73178/what-file-system-should-i-use-for-my-usb-drive/#:~:text=File%20systems%20are%20the%20sort,run%20into%20others%20on%20occasion.) for most compatibility with every OS and over 4GB files compatible.
