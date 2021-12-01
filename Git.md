@@ -4,6 +4,10 @@
 ```
 git checkout HEAD~x Makefile
 ```
+Search for a specific string changed during all history:
+```
+git log -S'get info' -p
+```
 
 Go back 'x' revisions back:
 ```
