@@ -1,5 +1,8 @@
 # ![Arch icon][arch_icon] Arch
 
+## TIP
+If a application doesn't work properly even though packages are installed, check that all optional packages for app are installed
+
 ## Whatsapp-nativefier fix
 Pressing ctrl+shift+i (on Linux) and the Devtools window will open. Then click on Application -> Service Workers And check the option Bypass for network.
 
