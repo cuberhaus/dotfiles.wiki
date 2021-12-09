@@ -3,6 +3,7 @@
 ## TIP
 If a application doesn't work properly even though packages are installed, check that all optional packages for app are installed
 
+
 ## Whatsapp-nativefier fix
 Pressing ctrl+shift+i (on Linux) and the Devtools window will open. Then click on Application -> Service Workers And check the option Bypass for network.
 
@@ -44,9 +45,17 @@ https://wiki.archlinux.org/index.php/Desktop_entries
 
 ### Bluetooth
 To use microphone on bluetooth headset swap from A2DP profile in bluetooth manager or pavucontrol to HSP/HFP
-https://wiki.archlinux.org/index.php/Bluetooth_headset
-https://bbs.archlinux.org/viewtopic.php?id=116895
-https://www.philips.co.in/c-f/XC000008687/what-is-a-bluetooth-profile-hsp,-hsp,-a2dp,-avrcp
+- https://wiki.archlinux.org/index.php/Bluetooth_headset
+- https://bbs.archlinux.org/viewtopic.php?id=116895
+- https://www.philips.co.in/c-f/XC000008687/what-is-a-bluetooth-profile-hsp,-hsp,-a2dp,-avrcp
+
+#### Troubleshoot 
+
+Use [debug](https://wiki.archlinux.org/title/Bluetooth#Troubleshooting) option with 
+```
+/usr/lib/bluetooth/bluetoothd -n -d
+```
+
 ### Pacman
 
 Print all environment variables:
