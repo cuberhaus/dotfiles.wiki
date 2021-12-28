@@ -1,5 +1,7 @@
-Other comments
-
+If a page is down try to use its cached version:
+```
+http://webcache.googleusercontent.com/search?q=cache:example.com/page.html
+```
 > In Unix-like operating systems, a device file or special file is an interface to a device driver that appears in a file system as if it were an ordinary file.  
 > On Linux they are in the /dev directory, according to the Filesystem Hierarchy Standard.
 
