@@ -1,99 +1,8 @@
-  :PROPERTIES:
-  :CUSTOM_ID: arquitectura-de-computadors
-  :STARTUP: inlineimages
-  :END:
-* Arquitectura de computadors
-  :PROPERTIES:
-  :CUSTOM_ID: arquitectura-de-computadors
-  :END:
-** Compiladors
-   :PROPERTIES:
-   :CUSTOM_ID: compiladors
-   :END:
-1. Para obtener el código ensamblador a partir de ficheros fuente:
-
-   #+begin_src sh
-   gcc -S miprograma_parte1.c miprogram_parte2.c
-   #+end_src
-
-2. Para obtener el código objeto a partir del código ensamblador de los
-   anteriores programas miprograma_parte1.s y miporgrama_parte2.s:
-
-   #+begin_src sh
-   gcc -c miprogram_parte1.s miprograma_parte2.s
-   #+end_src
-
-   - O equivalentemente:
-
-   #+begin_src sh
-   as miprograma_parte1.s miprograma_parte2.s
-   #+end_src
-
-3. Finalmente hay que linkar el código de ambos programas y generar uno
-   solo:
-
-   #+begin_src sh
-   gcc -o miprograma.x miprograma_parte1.o miprograma_parte2.o
-   #+end_src
-
-   - Alternativamente:
-
-   #+begin_src sh
-   ld -o miprograma.x miprograma_parte1.o miprograma_parte2.o
-   #+end_src
-
-Para ejecutar los tres pasos directamente:
-
-#+begin_src sh
-gcc -o miprograma miprograma_parte1.c miprograma_parte2.c
-#+end_src
-
-Para activar las optimizaciones en el compilador añadimos -O0 -O1 -O2
--O3
-
-1. No optimizar
-
-2. Optimizaciones básicas (equivale a -O)
-
-3. Optimizaciones avanzadas (requieren más tiempo)
-
-4. Optimizaciones arriesgadas (pueden relentizar el programa)
-
-** Recuento de instrucciones
-   :PROPERTIES:
-   :CUSTOM_ID: recuento-de-instrucciones
-   :END:
-- *Cálculo directo:* contar instrucciones, bucles...
-
-- *Contadores Hardware:* contadores internos, velocidad original, no
-  todos los procesadores tienen, necesario recompilar kernel para
-  acceder a ellos y no permite alterar el código original.
-
-- *Instrumentar el código:* Añadir instrucciones al código del programa
-  para contar instrucciones (o lo que haga falta).
-
-- *Simular el procesador:* Complejo, lento, lee el código compilado y
-  "ejecuta" el programa, permite saber si cambios en el procesador
-  mejoran o empeoran la ejecución de un programa (multiplicador más
-  lento pero que permite mas multiplicaciones en paralelo, mejora el
-  tiempo de ejecución del programa?).
-
-  Pide información al SO (y procesador) e instrumenta el código
-
-  #+begin_src sh
-  valgrind --tool=lackey ./miejecutable
-  #+end_src
-
-Convert machine code (in binary) to assembly
-
-#+begin_example
-objdump -d objecte.o
-#+end_example
+#+PROPERTY: header-args:emacs-lisp 
+#+STARTUP: inlineimages
+#+STARTUP: overview
 
 * Arch Install
-  :PROPERTIES:
-  :CUSTOM_ID: arch-install
-  :END:
 ** Give your user privileges
    :PROPERTIES:
    :CUSTOM_ID: give-your-user-privileges
@@ -232,10 +141,8 @@ Exec=/usr/bin/discord --no-sandbox
 [[https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting][Troubleshoot
 PulseAudio]]
 
+
 * [[./figures/Arch_icon.svg]]
-  :PROPERTIES:
-  :CUSTOM_ID: arch-iconarch_icon-arch
-  :END:
 ** TIP
    :PROPERTIES:
    :CUSTOM_ID: tip
@@ -639,10 +546,8 @@ Verify that you have a Gnome session in /usr/share/wayland-sessions.
    used: echo $XDG_SESSION_TYPE The response of that command should be
    wayland.
 
-** [[https://i.imgur.com/nnJ6y17.png]] Git
-   :PROPERTIES:
-   :CUSTOM_ID: imgur-git
-   :END:
+
+* [[./figures/git_icon.png]] Git
 [[https://git-scm.com/docs/git-checkout][Go]] back 'x' revisions back on
 a file:
 
@@ -764,11 +669,8 @@ git push
 
 Welcome to the dotfiles wiki!
 
-*
-[[https://i.imgur.com/g6wznqh.png?1]  I3 window manager
-  :PROPERTIES:
-  :CUSTOM_ID: img-i3-window-manager
-  :END:
+
+* [[./figures/i3_icon.png]]  I3 window manager
 ** Help
    :PROPERTIES:
    :CUSTOM_ID: help
@@ -806,10 +708,8 @@ i3-config-wizard
 
 i3 config file (v4)
 
-* [[./figures/libre_office.png ]]Libre Office
-  :PROPERTIES:
-  :CUSTOM_ID: img-libre-office
-  :END:
+
+* [[./figures/libre_office.png]] Libre Office
 ** Return to last edit position when opening files (You want this!)
    :PROPERTIES:
    :CUSTOM_ID: return-to-last-edit-position-when-opening-files-you-want-this
@@ -833,10 +733,8 @@ Install plugins by right clicking .oxt files
    :END:
 Tools -> Options -> View -> Icon Style -> Sukapura
 
-* [[./mac_icon.png]] MacOS
-  :PROPERTIES:
-  :CUSTOM_ID: macmacos_icon-macos
-  :END:
+
+* [[./figures/mac_icon.png]] MacOS
 ** Brew
    :PROPERTIES:
    :CUSTOM_ID: brew
@@ -892,10 +790,9 @@ http://webcache.googleusercontent.com/search?q=cache:example.com/page.html
   much faster than vim
 #+end_quote
 
-* [[https://i.imgur.com/2S75O8C.png?1]] Rclone
-   :PROPERTIES:
-   :CUSTOM_ID: rclone_iconrclone_icon-rclone
-   :END:
+
+* [[./figures/rclone_icon.png]] Rclone
+** Rclone to sync files
 Make remote an exact copy of the local folder > If you were to use copy
 instead of sync, it wouldn't delete extra files on the remote that are
 no longer needed, what we want > in this case is for the destination to
@@ -955,17 +852,14 @@ rclone check SOURCEDIRECTORY drive:DIRECTORYBEINGCOPIEDTO
 #+end_src
 
 ** Flags
-    :PROPERTIES:
-    :CUSTOM_ID: flags-1
-    :END:
 - -P Shows progress in real time
 
 Here you'll find all things i've learnt from linux thus far, enjoy!
 
-* [[https://i.imgur.com/RY2Xk5O.png?1]] SSH
-   :PROPERTIES:
-   :CUSTOM_ID: ssh-icon2ssh-icon2-ssh
-   :END:
+
+* [[./figures/ssh_icon.png]] SSH
+
+** Connect to a computer with ssh
 Connect to a computer using ssh: > systemctl start/enable sshd "ssh
 daemon" > Use arp -a to look for possible pc's to connect to.
 
@@ -973,15 +867,14 @@ daemon" > Use arp -a to look for possible pc's to connect to.
 ssh user@ip_or_alias
 #+end_example
 
-Create the
-[[https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh][key]]
+** Create a key
+Create the [[https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh][key]]
 
 #+begin_src sh
 ssh-keygen -t rsa -b 2048 -C "some name"
 #+end_src
 
-[[https://stackoverflow.com/questions/17846529/could-not-open-a-connection-to-your-authentication-agent][Open
-the program that holds private keys and then add the key]]\\
+[[https://stackoverflow.com/questions/17846529/could-not-open-a-connection-to-your-authentication-agent][Open the program that holds private keys and then add the key]]\\
 /Tip:/ Do not add the .pub (public key)
 
 #+begin_src sh
@@ -1009,10 +902,8 @@ Change from SSH to Https
 git remote set-url origin https://github.com/cuberhaus/dotfiles.git
 #+end_src
 
-* [[https://i.imgur.com/dc4F2u2.png?1]] Stow
-   :PROPERTIES:
-   :CUSTOM_ID: gnu-icongnu-icon-stow
-   :END:
+
+* [[./figures/stow_icon.png]] Stow
 Adding files to stow symlink:
 
 1. Create files with the same name of those we want to add to the repo
@@ -1051,20 +942,16 @@ git clone https://github.com/cuberhaus/dotfiles
 stow -nvt ~ dotfiles/
 #+end_src
 
-* [[https://i.imgur.com/EX9n2Ib.png?1]] Ubuntu
-  :PROPERTIES:
-  :CUSTOM_ID: ubuntuubuntu_icon-ubuntu
-  :END:
+
+* [[./figures/ubuntu_icon.png]] Ubuntu
 Print out manually installed packages
 
 #+begin_src sh
 comm -23 <(apt-mark showmanual | sort -u) <(gzip -dc /var/log/installer/initial-status.gz | sed -n 's/^Package: //p' | sort -u)
 #+end_src
 
-* [[https://i.imgur.com/YhHrNfG.png?1]] Text editor
-  :PROPERTIES:
-  :CUSTOM_ID: imgur-text-editor
-  :END:
+
+* [[./figures/vim_icon.png]] Text editor
 
 #+begin_quote
   A.k.a. The best Editor
@@ -1198,12 +1085,96 @@ select 'baz' first. If you pressed af again, it'd then select [bar
 Handy for seeing types and error messages without reaching for the
 mouse!
 
-* [[https://i.imgur.com/iccnuZA.png?1]]Wine
-   :PROPERTIES:
-   :CUSTOM_ID: imgwine
-   :END:
+
+* [[./figures/wine_icon.png]]  Wine
 Uninstall a wine application
 
 #+begin_src sh
 wine uninstaller
 #+end_src
+
+
+* Arquitectura de computadors
+** Compiladors
+   :PROPERTIES:
+   :CUSTOM_ID: compiladors
+   :END:
+1. Para obtener el código ensamblador a partir de ficheros fuente:
+
+   #+begin_src sh
+   gcc -S miprograma_parte1.c miprogram_parte2.c
+   #+end_src
+
+2. Para obtener el código objeto a partir del código ensamblador de los
+   anteriores programas miprograma_parte1.s y miporgrama_parte2.s:
+
+   #+begin_src sh
+   gcc -c miprogram_parte1.s miprograma_parte2.s
+   #+end_src
+
+   - O equivalentemente:
+
+   #+begin_src sh
+   as miprograma_parte1.s miprograma_parte2.s
+   #+end_src
+
+3. Finalmente hay que linkar el código de ambos programas y generar uno
+   solo:
+
+   #+begin_src sh
+   gcc -o miprograma.x miprograma_parte1.o miprograma_parte2.o
+   #+end_src
+
+   - Alternativamente:
+
+   #+begin_src sh
+   ld -o miprograma.x miprograma_parte1.o miprograma_parte2.o
+   #+end_src
+
+Para ejecutar los tres pasos directamente:
+
+#+begin_src sh
+gcc -o miprograma miprograma_parte1.c miprograma_parte2.c
+#+end_src
+
+Para activar las optimizaciones en el compilador añadimos -O0 -O1 -O2
+-O3
+
+1. No optimizar
+
+2. Optimizaciones básicas (equivale a -O)
+
+3. Optimizaciones avanzadas (requieren más tiempo)
+
+4. Optimizaciones arriesgadas (pueden relentizar el programa)
+
+** Recuento de instrucciones
+   :PROPERTIES:
+   :CUSTOM_ID: recuento-de-instrucciones
+   :END:
+- *Cálculo directo:* contar instrucciones, bucles...
+
+- *Contadores Hardware:* contadores internos, velocidad original, no
+  todos los procesadores tienen, necesario recompilar kernel para
+  acceder a ellos y no permite alterar el código original.
+
+- *Instrumentar el código:* Añadir instrucciones al código del programa
+  para contar instrucciones (o lo que haga falta).
+
+- *Simular el procesador:* Complejo, lento, lee el código compilado y
+  "ejecuta" el programa, permite saber si cambios en el procesador
+  mejoran o empeoran la ejecución de un programa (multiplicador más
+  lento pero que permite mas multiplicaciones en paralelo, mejora el
+  tiempo de ejecución del programa?).
+
+  Pide información al SO (y procesador) e instrumenta el código
+
+  #+begin_src sh
+  valgrind --tool=lackey ./miejecutable
+  #+end_src
+
+Convert machine code (in binary) to assembly
+
+#+begin_example
+objdump -d objecte.o
+#+end_example
