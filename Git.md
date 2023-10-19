@@ -101,6 +101,10 @@ git reflog expire --expire=now --all && git gc --prune=now --aggressive
 git push
 ```
 
+When having a problem with git commits because of size (it will uncommit everything from current branch "local")
+```
+git reset --soft origin/HEAD
+```
 [rclone_icon]: https://i.imgur.com/2S75O8C.png?1
 [ssh icon2]: https://i.imgur.com/RY2Xk5O.png?1
 [ssh icon]: https://i.imgur.com/Jtz8Dma.png?1
